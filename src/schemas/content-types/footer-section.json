@@ -1,0 +1,40 @@
+{
+  "kind": "singleType",
+  "collectionName": "footer_sections",
+  "info": {
+    "singularName": "footer-section",
+    "pluralName": "footer-sections",
+    "displayName": "Footer Section",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "newsletterSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "footer-section.newsletter-seciton"
+    },
+    "company_info": {
+      "type": "component",
+      "repeatable": false,
+      "component": "footer-section.company-info-section"
+    },
+    "site_links": {
+      "type": "component",
+      "repeatable": false,
+      "component": "footer-section.about-us-links"
+    },
+    "contact_us": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer-section.contact-us"
+    },
+    "footer_legal": {
+      "type": "component",
+      "repeatable": false,
+      "component": "footer-section.copyright-section"
+    }
+  }
+}

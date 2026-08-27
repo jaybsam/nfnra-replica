@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_board_members_biography_sections",
+  "info": {
+    "displayName": "Biography Section"
+  },
+  "options": {},
+  "attributes": {
+    "sectionTitle": {
+      "type": "text"
+    },
+    "content": {
+      "type": "blocks"
+    }
+  }
+}

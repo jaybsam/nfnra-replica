@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_sponsorships_page_section_service_area_sections",
+  "info": {
+    "displayName": "Service Area Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "cardItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sponsorships-page-section.card"
+    }
+  }
+}

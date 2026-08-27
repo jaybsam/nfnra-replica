@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "photo_gallery_categories",
+  "info": {
+    "singularName": "photo-gallery-category",
+    "pluralName": "photo-gallery-categories",
+    "displayName": "Photo Gallery Category"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    }
+  }
+}

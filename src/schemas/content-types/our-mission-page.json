@@ -1,0 +1,60 @@
+{
+  "kind": "singleType",
+  "collectionName": "our_mission_pages",
+  "info": {
+    "singularName": "our-mission-page",
+    "pluralName": "our-mission-pages",
+    "displayName": "Our Mission Page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "PromoBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "MissionSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.content-section"
+    },
+    "BlockquoteSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.blockquote-section"
+    },
+    "ImageGallery": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.image-gallery"
+    },
+    "ListSection": {
+      "type": "component",
+      "repeatable": true,
+      "component": "our-mission-section.list-section"
+    },
+    "SearchWidget": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.search-widget"
+    },
+    "CategoriesWidget": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.categories-widget"
+    },
+    "GalleryWidget": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.social-gallery-widget"
+    },
+    "NewsletterWidget": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.newsletter-widget"
+    }
+  }
+}

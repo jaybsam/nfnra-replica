@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "photo_galleries",
+  "info": {
+    "singularName": "photo-gallery",
+    "pluralName": "photo-galleries",
+    "displayName": "Photo Gallery",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "photo_gallery_categories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::photo-gallery-category.photo-gallery-category"
+    },
+    "image_name": {
+      "type": "string"
+    }
+  }
+}

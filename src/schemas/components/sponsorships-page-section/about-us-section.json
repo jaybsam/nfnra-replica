@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_sponsorships_page_section_about_us_sections",
+  "info": {
+    "displayName": "About Us Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "listSection": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sponsorships-page-section.list-section"
+    },
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sponsorships-page-section.image-gallery"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_our_mission_section_newsletter_widgets",
+  "info": {
+    "displayName": "Newsletter Widget"
+  },
+  "options": {},
+  "attributes": {
+    "widget_title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "form_action": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string"
+    }
+  }
+}

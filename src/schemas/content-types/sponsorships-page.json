@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "sponsorships_pages",
+  "info": {
+    "singularName": "sponsorships-page",
+    "pluralName": "sponsorships-pages",
+    "displayName": "Sponsorships Page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "sponsorshipAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "sponsorUsSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sponsorships-page-section.about-us-section"
+    },
+    "serviceAreaSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sponsorships-page-section.service-area-section"
+    }
+  }
+}

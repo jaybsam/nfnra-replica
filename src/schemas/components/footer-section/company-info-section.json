@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_footer_section_company_info_sections",
+  "info": {
+    "displayName": "Company Info Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "company_logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "social_links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer-section.social-platform"
+    }
+  }
+}

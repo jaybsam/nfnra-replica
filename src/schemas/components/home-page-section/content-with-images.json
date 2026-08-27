@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_home_page_section_content_with_images",
+  "info": {
+    "displayName": "Content with Images",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.images"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "buttonLink": {
+      "type": "string"
+    }
+  }
+}

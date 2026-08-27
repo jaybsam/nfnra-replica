@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_our_mission_section_list_sections",
+  "info": {
+    "displayName": "List Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "listItem": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.list-item"
+    }
+  }
+}

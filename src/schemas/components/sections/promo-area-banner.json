@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_sections_promo_area_banners",
+  "info": {
+    "displayName": "Promo Area Banner"
+  },
+  "options": {},
+  "attributes": {
+    "pageTitle": {
+      "type": "string"
+    },
+    "backgroundImage": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "breadcrumb_home_page": {
+      "type": "string",
+      "default": "Home"
+    },
+    "breadcrumb_current_page": {
+      "type": "string"
+    },
+    "breadcrumb_home_link": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "tribal_partners",
+  "info": {
+    "singularName": "tribal-partner",
+    "pluralName": "tribal-partners",
+    "displayName": "Tribal Partner"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "paragraph": {
+      "type": "text"
+    },
+    "partnersLogo": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.partners-logo"
+    }
+  }
+}

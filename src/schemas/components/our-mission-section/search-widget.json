@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_our_mission_section_search_widgets",
+  "info": {
+    "displayName": "Search Widget"
+  },
+  "options": {},
+  "attributes": {
+    "widget_title": {
+      "type": "string"
+    }
+  }
+}

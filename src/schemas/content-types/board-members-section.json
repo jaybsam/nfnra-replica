@@ -1,0 +1,24 @@
+{
+  "kind": "singleType",
+  "collectionName": "board_members_sections",
+  "info": {
+    "singularName": "board-members-section",
+    "pluralName": "board-members-sections",
+    "displayName": "Board Members Section"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "boardMemberAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "board_members": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::board-member.board-member"
+    }
+  }
+}

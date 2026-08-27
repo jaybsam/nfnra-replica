@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_footer_section_footer_links",
+  "info": {
+    "displayName": "Links",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "item_name": {
+      "type": "string"
+    },
+    "item_link": {
+      "type": "string"
+    }
+  }
+}

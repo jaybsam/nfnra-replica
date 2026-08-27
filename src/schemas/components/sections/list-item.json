@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_list_items",
+  "info": {
+    "displayName": "List Item",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  }
+}

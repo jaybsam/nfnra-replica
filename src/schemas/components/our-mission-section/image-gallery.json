@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_our_mission_section_image_galleries",
+  "info": {
+    "displayName": "Image Gallery"
+  },
+  "options": {},
+  "attributes": {
+    "images": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": true
+    },
+    "columns": {
+      "type": "integer",
+      "default": 2,
+      "max": 2
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_board_members_leadership_items",
+  "info": {
+    "displayName": "Leadership Items"
+  },
+  "options": {},
+  "attributes": {
+    "item": {
+      "type": "blocks"
+    }
+  }
+}

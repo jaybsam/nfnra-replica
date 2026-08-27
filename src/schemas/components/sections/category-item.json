@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_sections_category_items",
+  "info": {
+    "displayName": "Category Item"
+  },
+  "options": {},
+  "attributes": {
+    "category_name": {
+      "type": "string"
+    },
+    "category_link": {
+      "type": "string"
+    },
+    "post_count": {
+      "type": "integer"
+    }
+  }
+}

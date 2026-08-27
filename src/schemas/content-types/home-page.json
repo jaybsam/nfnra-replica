@@ -1,0 +1,58 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home Page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "heroSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home-page-section.hero-banner"
+    },
+    "featureItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home-page-section.feature-item",
+      "max": 4
+    },
+    "historySection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home-page-section.content-with-images"
+    },
+    "missionSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "home-page-section.mission-with-video"
+    },
+    "initiativesTitle": {
+      "type": "string"
+    },
+    "initiativesSubtitle": {
+      "type": "text"
+    },
+    "initiativeItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home-page-section.initiative-item"
+    },
+    "eventsTitle": {
+      "type": "string"
+    },
+    "eventsSubtitle": {
+      "type": "text"
+    },
+    "eventItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home-page-section.event-item"
+    }
+  }
+}

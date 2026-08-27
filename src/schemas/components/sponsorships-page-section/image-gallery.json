@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_sponsorships_page_section_image_galleries",
+  "info": {
+    "displayName": "Image Gallery",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "imageText": {
+      "type": "text"
+    }
+  }
+}

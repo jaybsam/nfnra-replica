@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_us_pages",
+  "info": {
+    "singularName": "about-us-page",
+    "pluralName": "about-us-pages",
+    "displayName": "About Us Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "aboutUsAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "aboutUsSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sponsorships-page-section.about-us-section"
+    },
+    "serviceAreaSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.service-area-section"
+    }
+  }
+}

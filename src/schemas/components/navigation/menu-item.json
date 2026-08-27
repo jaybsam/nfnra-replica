@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_navigation_menu_items",
+  "info": {
+    "displayName": "Menu Item",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "link": {
+      "type": "string"
+    },
+    "target": {
+      "type": "enumeration",
+      "enum": [
+        "_self",
+        "_blank"
+      ],
+      "required": true,
+      "default": "_self"
+    },
+    "children": {
+      "type": "component",
+      "repeatable": true,
+      "component": "navigation.menu-item-child"
+    }
+  }
+}

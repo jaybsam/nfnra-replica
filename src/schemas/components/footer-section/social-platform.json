@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_footer_section_social_platforms",
+  "info": {
+    "displayName": "Social Platform"
+  },
+  "options": {},
+  "attributes": {
+    "platform": {
+      "type": "enumeration",
+      "enum": [
+        "facebook",
+        "instagram",
+        "twitter",
+        "linkedIn"
+      ],
+      "default": "facebook"
+    },
+    "platform_link": {
+      "type": "string"
+    }
+  }
+}

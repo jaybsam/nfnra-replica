@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_sponsorships_page_section_list_items",
+  "info": {
+    "displayName": "List Items"
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "blocks"
+    }
+  }
+}

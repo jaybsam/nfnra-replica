@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_our_mission_section_categories_widgets",
+  "info": {
+    "displayName": "Categories Widget"
+  },
+  "options": {},
+  "attributes": {
+    "widget_title": {
+      "type": "string"
+    },
+    "category_items": {
+      "displayName": "Category Item",
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.category-item"
+    }
+  }
+}

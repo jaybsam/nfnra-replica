@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_our_mission_section_social_gallery_widgets",
+  "info": {
+    "displayName": "Social Gallery Widget"
+  },
+  "options": {},
+  "attributes": {
+    "widget_title": {
+      "type": "string"
+    },
+    "gallery_images": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": true
+    },
+    "columns": {
+      "type": "integer",
+      "default": 3
+    }
+  }
+}

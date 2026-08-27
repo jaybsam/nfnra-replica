@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_sponsorships_page_section_list_sections",
+  "info": {
+    "displayName": "List Section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "listItem": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sponsorships-page-section.list-items"
+    }
+  }
+}

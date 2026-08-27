@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_sponsorships_page_section_cards",
+  "info": {
+    "displayName": "Card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "listItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sponsorships-page-section.list-items"
+    }
+  }
+}

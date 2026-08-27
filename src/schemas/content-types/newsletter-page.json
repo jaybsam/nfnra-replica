@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "newsletter_pages",
+  "info": {
+    "singularName": "newsletter-page",
+    "pluralName": "newsletter-pages",
+    "displayName": "Newsletter Page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "newsletterPromoAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "newsletter_cards": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::newsletter-card.newsletter-card"
+    }
+  }
+}

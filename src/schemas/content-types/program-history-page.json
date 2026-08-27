@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "program_history_pages",
+  "info": {
+    "singularName": "program-history-page",
+    "pluralName": "program-history-pages",
+    "displayName": "Program History Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "programHistoryAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "contentSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.content-section"
+    },
+    "blockquoteSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "our-mission-section.blockquote-section"
+    },
+    "challengesSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.challenge-item"
+    },
+    "narrativeSection": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.paragraph"
+    }
+  }
+}

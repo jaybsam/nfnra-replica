@@ -1,0 +1,24 @@
+{
+  "kind": "singleType",
+  "collectionName": "testimonial_pages",
+  "info": {
+    "singularName": "testimonial-page",
+    "pluralName": "testimonial-pages",
+    "displayName": "Testimonial Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "testimonialAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "testimonials": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::testimonial.testimonial"
+    }
+  }
+}

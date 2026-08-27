@@ -1,0 +1,20 @@
+{
+  "name": "dev-nfnra-replica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plain Express/Node replica of the public (GET-only, unauthenticated) Strapi REST API for the dev_nfnra project, backed by a SQLite mirror of the original MySQL dump.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:convert": "node scripts/convert-dump-to-sqlite.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

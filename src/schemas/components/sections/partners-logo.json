@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_sections_partners_logos",
+  "info": {
+    "displayName": "Partners Logo",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "logoName": {
+      "type": "string"
+    },
+    "websiteUrl": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

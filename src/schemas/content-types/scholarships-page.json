@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "scholarships_pages",
+  "info": {
+    "singularName": "scholarships-page",
+    "pluralName": "scholarships-pages",
+    "displayName": "Scholarships Page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "scholarshipAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "aboutUsSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sponsorships-page-section.about-us-section"
+    },
+    "serviceAreaSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.service-area-section"
+    }
+  }
+}

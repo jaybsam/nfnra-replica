@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_elements_tags",
+  "info": {
+    "displayName": "tags"
+  },
+  "options": {},
+  "attributes": {
+    "tag": {
+      "type": "text"
+    }
+  }
+}

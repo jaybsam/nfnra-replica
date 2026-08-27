@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_sections_program_challenges_sections",
+  "info": {
+    "displayName": "Program Challenges Section"
+  },
+  "options": {},
+  "attributes": {
+    "intro_text": {
+      "type": "blocks"
+    },
+    "challenge_list": {
+      "displayName": "Challenge Item",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.challenge-item"
+    },
+    "conclusion_text": {
+      "type": "blocks"
+    }
+  }
+}

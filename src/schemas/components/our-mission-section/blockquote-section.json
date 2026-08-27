@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_our_mission_section_blockquote_sections",
+  "info": {
+    "displayName": "Blockquote Section"
+  },
+  "options": {},
+  "attributes": {
+    "quote_title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "blocks"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_footer_section_contact_uses",
+  "info": {
+    "displayName": "Contact Us"
+  },
+  "options": {},
+  "attributes": {
+    "contact_type": {
+      "type": "enumeration",
+      "enum": [
+        "address",
+        "email",
+        "phone"
+      ],
+      "default": "email"
+    },
+    "info": {
+      "type": "string"
+    }
+  }
+}

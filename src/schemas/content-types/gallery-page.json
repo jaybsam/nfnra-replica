@@ -1,0 +1,31 @@
+{
+  "kind": "singleType",
+  "collectionName": "gallery_pages",
+  "info": {
+    "singularName": "gallery-page",
+    "pluralName": "gallery-pages",
+    "displayName": "Gallery Page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "galleryAreaBanner": {
+      "type": "component",
+      "repeatable": false,
+      "component": "sections.promo-area-banner"
+    },
+    "gallery_title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "photo_galleries": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::photo-gallery.photo-gallery"
+    }
+  }
+}
